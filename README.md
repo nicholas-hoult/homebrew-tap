@@ -1,9 +1,15 @@
 # homebrew-tap
 
-Homebrew tap for [makit](https://github.com/nicholas-hoult/makit), a native manager for local Claude Code and Codex sessions.
+Homebrew tap for [makit](https://github.com/nicholas-hoult/makit), a native terminal for AI coding sessions.
 
 ```bash
 brew install --cask nicholas-hoult/tap/makit
 ```
 
-The cask is updated automatically after each makit release. makit is not signed or notarized yet, so the cask removes the quarantine flag after installing; see the makit README for details.
+The cask tracks [makit releases](https://github.com/nicholas-hoult/makit/releases) and installs the same signed, notarized app. See the [makit README](https://github.com/nicholas-hoult/makit#install) for details.
+
+
+
+
+
+
