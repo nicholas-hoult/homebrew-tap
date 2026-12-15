@@ -1,6 +1,6 @@
 cask "makit" do
-  version "0.2.39"
-  sha256 "644d0b8f34be755ca9bdcf80a5fbe6240a9e372ecb6e5fb4f356e6bf919ba89d"
+  version "0.2.40"
+  sha256 "b4c9ab480eef17d287c56ef7f0972f972c980d40408087abee48a795610ba295"
 
   url "https://github.com/nicholas-hoult/makit/releases/download/v#{version}/makit-#{version}-universal.dmg"
   name "makit"
